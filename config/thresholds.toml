@@ -1,0 +1,15 @@
+# Critical-cell rules. These values are choices for this project, not
+# operator targets. Change them here; the dashboard and the tests read this file.
+
+[thresholds]
+# A sample is "poor" when the KPI is below the value.
+rsrp_dbm = -110.0
+rsrq_db = -15.0
+sinr_db = 0.0
+dl_throughput_mbps = 5.0
+
+[rules]
+# A cell is critical when the share of poor samples of one KPI is above this.
+critical_share = 0.20
+# A cell is on watch when the share is above this (and not critical).
+watch_share = 0.10
