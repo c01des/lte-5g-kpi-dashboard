@@ -1,0 +1,63 @@
+{
+  "runs": 100,
+  "cells": 1500,
+  "per_scenario": {
+    "healthy": {
+      "cells": 773,
+      "flagged_share": 0.031,
+      "correct_share": 0.969
+    },
+    "coverage": {
+      "cells": 194,
+      "flagged_share": 1.0,
+      "correct_share": 1.0
+    },
+    "interference": {
+      "cells": 187,
+      "flagged_share": 1.0,
+      "correct_share": 1.0
+    },
+    "capacity": {
+      "cells": 181,
+      "flagged_share": 1.0,
+      "correct_share": 1.0
+    },
+    "late_coverage": {
+      "cells": 165,
+      "flagged_share": 1.0,
+      "correct_share": 1.0
+    }
+  },
+  "confusion": {
+    "healthy": {
+      "ok": 749,
+      "coverage": 0,
+      "interference": 0,
+      "capacity": 24
+    },
+    "coverage": {
+      "ok": 0,
+      "coverage": 194,
+      "interference": 0,
+      "capacity": 0
+    },
+    "interference": {
+      "ok": 0,
+      "coverage": 0,
+      "interference": 187,
+      "capacity": 0
+    },
+    "capacity": {
+      "ok": 0,
+      "coverage": 0,
+      "interference": 0,
+      "capacity": 181
+    },
+    "late_coverage": {
+      "ok": 0,
+      "coverage": 165,
+      "interference": 0,
+      "capacity": 0
+    }
+  }
+}
