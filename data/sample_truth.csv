@@ -1,0 +1,16 @@
+cell_id,scenario
+S01-1,healthy
+S01-2,coverage
+S01-3,healthy
+S02-1,interference
+S02-2,healthy
+S02-3,capacity
+S03-1,healthy
+S03-2,late_coverage
+S03-3,healthy
+S04-1,healthy
+S04-2,interference
+S04-3,healthy
+S05-1,capacity
+S05-2,healthy
+S05-3,coverage
