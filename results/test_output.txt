@@ -1,0 +1,28 @@
+Output of: python -m pytest -v (Python 3.14, Windows 10)
+
+test_app.py::test_app_runs_and_flags_seven_cells PASSED
+test_app.py::test_technology_filter PASSED
+test_app.py::test_cell_filter_with_healthy_cell PASSED
+test_app.py::test_every_kpi_can_be_charted PASSED
+test_data.py::test_shape_and_columns PASSED
+test_data.py::test_values_stay_in_reporting_ranges PASSED
+test_data.py::test_same_seed_same_data PASSED
+test_data.py::test_committed_sample_matches_generator PASSED
+test_data.py::test_scenarios_shape_the_kpis PASSED
+test_data.py::test_late_fault_starts_halfway PASSED
+test_data.py::test_validate_rejects_missing_columns PASSED
+test_data.py::test_validate_drops_bad_numbers PASSED
+test_kpi.py::test_config_values PASSED
+test_kpi.py::test_bad_config_is_rejected PASSED
+test_kpi.py::test_filters PASSED
+test_kpi.py::test_sample_diagnosis_matches_hidden_scenarios PASSED
+test_kpi.py::test_period_filter_reveals_late_fault PASSED
+test_kpi.py::test_summary_columns_and_order PASSED
+test_kpi.py::test_rule_order[shares0-expected0] PASSED
+test_kpi.py::test_rule_order[shares1-expected1] PASSED
+test_kpi.py::test_rule_order[shares2-expected2] PASSED
+test_kpi.py::test_rule_order[shares3-expected3] PASSED
+test_kpi.py::test_rule_order[shares4-expected4] PASSED
+test_kpi.py::test_empty_selection PASSED
+test_kpi.py::test_daily_means PASSED
+============================= 25 passed ==============================
